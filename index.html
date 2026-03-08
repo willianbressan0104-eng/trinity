@@ -1,0 +1,408 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trinity Grife | Luxury Sneakers</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins;
+background:#0a0a0a;
+color:white;
+}
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+background:black;
+border-bottom:1px solid #222;
+
+}
+
+.logo img{
+
+height:60px;
+
+}
+
+.menu a{
+
+color:white;
+text-decoration:none;
+margin-left:40px;
+font-weight:300;
+transition:.3s;
+
+}
+
+.menu a:hover{
+
+color:gold;
+
+}
+
+.hero{
+
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(180deg,#000,#0a0a0a);
+
+}
+
+.hero h1{
+
+font-size:55px;
+font-family:Playfair Display;
+color:gold;
+
+}
+
+.hero p{
+
+margin-top:20px;
+max-width:600px;
+opacity:.8;
+
+}
+
+.btn{
+
+margin-top:30px;
+background:gold;
+color:black;
+padding:15px 40px;
+text-decoration:none;
+font-weight:600;
+border-radius:30px;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+
+}
+
+.section{
+
+padding:100px 10%;
+
+}
+
+.title{
+
+font-size:40px;
+font-family:Playfair Display;
+color:gold;
+margin-bottom:50px;
+
+}
+
+.products{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:40px;
+
+}
+
+.product{
+
+background:#111;
+border-radius:12px;
+overflow:hidden;
+transition:.4s;
+
+}
+
+.product:hover{
+
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(255,215,0,.15);
+
+}
+
+.product img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+
+}
+
+.product-info{
+
+padding:20px;
+text-align:center;
+
+}
+
+.price{
+
+color:gold;
+margin:10px 0;
+
+}
+
+.review-section{
+
+background:#050505;
+
+}
+
+.reviews{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+.review{
+
+background:#111;
+padding:30px;
+border-radius:10px;
+
+}
+
+footer{
+
+padding:60px;
+text-align:center;
+background:black;
+border-top:1px solid #222;
+
+}
+
+.whatsapp{
+
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25d366;
+padding:18px 25px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-weight:600;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="logo.png">
+
+</div>
+
+<div class="menu">
+
+<a href="#">Home</a>
+<a href="#">Sneakers</a>
+<a href="#">Drops</a>
+<a href="#">Contato</a>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<h1>Trinity Grife</h1>
+
+<p>Luxury Sneakers selecionados para quem exige estilo, exclusividade e autenticidade.</p>
+
+<a href="#produtos" class="btn">Explorar Coleção</a>
+
+</section>
+
+<section class="section" id="produtos">
+
+<div class="title">Sneakers em Destaque</div>
+
+<div class="products">
+
+<div class="product">
+
+<img src="https://images.stockx.com/images/Nike-Air-Force-1-07-White-Product.jpg">
+
+<div class="product-info">
+
+<h3>Nike Air Force 1</h3>
+
+<div class="price">R$399</div>
+
+<a class="btn" href="https://wa.me/5541999031437?text=Olá%20vim%20do%20site%20Trinity%20Grife%20e%20quero%20informações%20sobre%20o%20Nike%20Air%20Force%201">Comprar</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.stockx.com/images/Nike-Dunk-Low-Retro-White-Black-Panda-2021-Product.jpg">
+
+<div class="product-info">
+
+<h3>Nike Dunk Panda</h3>
+
+<div class="price">R$459</div>
+
+<a class="btn" href="https://wa.me/5541999031437?text=Olá%20vim%20do%20site%20Trinity%20Grife%20e%20quero%20informações%20sobre%20o%20Nike%20Dunk%20Panda">Comprar</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.stockx.com/images/Air-Jordan-1-Retro-High-OG-Chicago-Lost-and-Found-Product.jpg">
+
+<div class="product-info">
+
+<h3>Air Jordan 1 Chicago</h3>
+
+<div class="price">R$799</div>
+
+<a class="btn" href="https://wa.me/5541999031437?text=Olá%20vim%20do%20site%20Trinity%20Grife%20e%20quero%20informações%20sobre%20o%20Air%20Jordan%201">Comprar</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.stockx.com/images/adidas-Yeezy-Boost-350-V2-Zebra-Product.jpg">
+
+<div class="product-info">
+
+<h3>Yeezy Boost 350</h3>
+
+<div class="price">R$699</div>
+
+<a class="btn" href="https://wa.me/5541999031437?text=Olá%20vim%20do%20site%20Trinity%20Grife%20e%20quero%20informações%20sobre%20o%20Yeezy%20350">Comprar</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.stockx.com/images/New-Balance-550-White-Green-Product.jpg">
+
+<div class="product-info">
+
+<h3>New Balance 550</h3>
+
+<div class="price">R$529</div>
+
+<a class="btn" href="https://wa.me/5541999031437?text=Olá%20vim%20do%20site%20Trinity%20Grife%20e%20quero%20informações%20sobre%20o%20New%20Balance%20550">Comprar</a>
+
+</div>
+
+</div>
+
+<div class="product">
+
+<img src="https://images.stockx.com/images/Nike-Air-Max-90-White-Product.jpg">
+
+<div class="product-info">
+
+<h3>Nike Air Max 90</h3>
+
+<div class="price">R$489</div>
+
+<a class="btn" href="https://wa.me/5541999031437?text=Olá%20vim%20do%20site%20Trinity%20Grife%20e%20quero%20informações%20sobre%20o%20Air%20Max%2090">Comprar</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section review-section">
+
+<div class="title">Clientes da Trinity</div>
+
+<div class="reviews">
+
+<div class="review">
+
+⭐⭐⭐⭐⭐  
+"Atendimento rápido e produto perfeito."
+
+<br><br>
+Lucas M.
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐  
+"Loja confiável, recomendo muito."
+
+<br><br>
+Mariana R.
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐  
+"Meu Dunk chegou perfeito."
+
+<br><br>
+Rafael P.
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Trinity Grife © 2026</p>
+
+<p>Luxury Sneakers & Street Culture</p>
+
+<p>WhatsApp: (41) 99903-1437</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5541999031437">WhatsApp</a>
+
+</body>
+
+</html>
